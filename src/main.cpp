@@ -16,7 +16,7 @@ using namespace std;
 int main(int argc, char* argv[]) {
 if (argc !=2) {
         cerr<<"Incorrect usage. correct usage is...."<<endl;
-        cerr<<"hydro <input.hy>"<<endl;
+        cerr<<"delta <input.hy>"<<endl;
         return EXIT_FAILURE;
     }
 
